@@ -1,0 +1,8 @@
+{
+  "name": "develop-from-spec-omp-extension",
+  "private": true,
+  "type": "module",
+  "omp": {
+    "extensions": ["./index.ts"]
+  }
+}
